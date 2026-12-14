@@ -1,35 +1,56 @@
-### Merhaba, ben İlayda Keskin 👋
+# İlayda Keskin
 
-**Fırat Üniversitesi Yazılım Mühendisliği** 3. sınıf öğrencisiyim. Ağırlıklı olarak **Siber Güvenlik (Web Uygulama Sızma Testleri)**, **Yapay Zekâ destekli otomasyon sistemleri** ve **Full-Stack Web/Mobil geliştirme** alanlarında projeler geliştiriyorum.
+**Software Engineering Student**
 
----
-
-### 🛠️ Teknoloji ve Araç Yığınım
-
-* **Programlama Dilleri:** Python, C, C++, C#, Java, PHP, Dart, JavaScript
-* **Web & Mobil Geliştirme:** FastAPI, HTML5, CSS3, Flutter, MySQL, PostgreSQL
-* **Siber Güvenlik & Sistem:** Kali Linux, OWASP ZAP, Burp Suite, Nmap, SQLmap, Nikto, Nuclei, Nessus, ffuf, Playwright
-* **Oyun & Simülasyon / Diğer:** Unity 3D, MATLAB, Git
+Fırat University · Türkiye
 
 ---
 
-### 🚀 Öne Çıkan Projelerim
+## ABOUT
 
-* **SecureFlow AI (`pen-test-platformu`):** Python, FastAPI, PostgreSQL, Playwright ve OWASP ZAP kullanarak geliştirdiğim otomatik web uygulaması zafiyet tarama ve doğrulama platformu.
-* **AgroTwin :** Tarımsal don ve kuraklık analizi için Python ve Unity 3D tabanlı dijital ikiz simülasyon prototipi.
-* **E-Ticaret Yönetim Sistemi (`kozmetik_magazasi`):** PHP, MySQL ve yönetim paneli mimarisiyle geliştirilmiş tam kapsamlı web uygulaması.
-* **Zincir Mağaza Yönetim Sistemi:** Java GUI ve UML mimarisiyle tasarlanmış nesne yönelimli masaüstü yönetim yazılımı.
+Software Engineering student interested in building meaningful software solutions, exploring emerging technologies, and continuously developing technical skills through practical experience.
 
----
+## AREAS OF INTEREST
 
-### 📌 Deneyim ve Topluluk
+- Software Development
+- Backend Engineering
+- Artificial Intelligence
+- Data Engineering
+- Application Security
 
-* 🛡️ **Siber Güvenlik Stajyeri** — Fırat Üniversitesi Dijital Dönüşüm ve Yazılım Ofisi (DDYO) *(Web uygulama güvenliği ve zafiyet analizi)*
-* 🚩 **Siber Vatan** — Ofansif siber güvenlik ve CTF çalışmaları
-* 🤝 **Gönüllü & Takım Kaptanı** — TEKNOFEST 2026 & Hackathon organizasyonları
+## TECHNOLOGIES
 
----
+**Languages**
 
-### 📫 İletişim
+Java · Python · C · C++ · PHP · JavaScript
 
-* **E-posta:** keskinilayda00@gmail.com
+**Frameworks & Tools**
+
+FastAPI · Flutter · Unity · Git · Docker
+
+**Databases**
+
+PostgreSQL · MySQL
+
+## SELECTED PROJECTS
+
+A selection of academic, personal, and collaborative projects.
+
+- **AgroTwin** — Agricultural digital twin simulation
+- **Cosmetics E-Commerce System** — Web-based e-commerce and management application
+- **Chain Store Management System** — Java-based object-oriented management application
+- More projects coming soon.
+
+## EDUCATION & EXPERIENCE
+
+**Fırat University**
+
+B.Sc. in Software Engineering
+
+**Cybersecurity Intern**
+
+Digital Transformation and Software Office — Fırat University
+
+## CONNECT
+
+[LinkedIn](https://www.linkedin.com/in/ilayda-keskin-1186b42b1) · [GitHub](https://github.com/keskinilayda00-oss) · [Email](mailto:keskinilayda00@gmail.com)
