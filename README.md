@@ -16,7 +16,7 @@
 ### 🚀 Öne Çıkan Projelerim
 
 * **SecureFlow AI (`pen-test-platformu`):** Python, FastAPI, PostgreSQL, Playwright ve OWASP ZAP kullanarak geliştirdiğim otomatik web uygulaması zafiyet tarama ve doğrulama platformu.
-* **AgroTwin (TEKNOFEST 2026 Yarı Finalisti):** Tarımsal don ve kuraklık analizi için Python ve Unity 3D tabanlı dijital ikiz simülasyon prototipi.
+* **AgroTwin :** Tarımsal don ve kuraklık analizi için Python ve Unity 3D tabanlı dijital ikiz simülasyon prototipi.
 * **E-Ticaret Yönetim Sistemi (`kozmetik_magazasi`):** PHP, MySQL ve yönetim paneli mimarisiyle geliştirilmiş tam kapsamlı web uygulaması.
 * **Zincir Mağaza Yönetim Sistemi:** Java GUI ve UML mimarisiyle tasarlanmış nesne yönelimli masaüstü yönetim yazılımı.
 
