@@ -32,4 +32,4 @@
 
 ### 📫 İletişim
 
-* **E-posta:** ilaydakeskin005@gmail.com
+* **E-posta:** keskinilayda00@gmail.com
